@@ -15,3 +15,5 @@
 - Laravel integration: auto-discovered service provider, `config/fhir.php` with multiple connections,
   `Fhir` facade, injectable `FhirClient`, tokens cached in Laravel's cache, `Fhir::useHttpClient()` for tests.
 - `Reference::make()` leaves `urn:`, `#` and absolute references unchanged.
+- Opt-in integration suite against a live FHIR R4 server (`composer test:integration`, HAPI public
+  server by default), plus a weekly/on-demand GitHub Actions workflow for it.

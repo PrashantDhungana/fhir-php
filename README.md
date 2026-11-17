@@ -349,8 +349,28 @@ A 401 invalidates the cached token and retries once. GET, PUT, DELETE and POST `
 
 ```bash
 composer install
-vendor/bin/phpunit
+composer test
 ```
+
+The unit tests use a fake HTTP client and need no network.
+
+### Against a real server
+
+An integration suite runs the client against a live FHIR R4 server: metadata, create, conditional create, GET and POST search, paging through server next links, versioned updates and conflicts, `modify()`, a transaction with placeholder references, a batch with a failing entry, AllergyIntolerance and DocumentReference round trips, `$binary-access-read`, and a 404. It is not part of `composer test`.
+
+```bash
+composer test:integration
+```
+
+It defaults to the public HAPI test server (`https://hapi.fhir.org/baseR4`). To use another server:
+
+```bash
+FHIR_INTEGRATION_URL=https://your-sandbox.example/fhir FHIR_INTEGRATION_TOKEN=... composer test:integration
+```
+
+It writes only synthetic resources under the identifier system `http://example.org/fhir-php-integration-test` and deletes them afterwards. **Only point it at a test server**, never one with real patients. A server that has switched off an optional feature (the public HAPI server has no `$binary-access-read`) shows that test as incomplete, not failed.
+
+In GitHub Actions, the "Integration" workflow runs weekly and on demand, kept separate from pull request checks so a slow public server can't block a merge.
 
 ## License
 
