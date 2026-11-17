@@ -1,0 +1,64 @@
+{
+    "name": "prashant/fhir-php",
+    "description": "A small, framework-agnostic FHIR R4 client and toolkit for PHP: OAuth2 client credentials, safe Bundle pagination, data-type helpers, resource parsers and an Appointment builder.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "fhir",
+        "fhir-r4",
+        "hl7",
+        "healthcare",
+        "psr-18",
+        "smart-on-fhir",
+        "interoperability"
+    ],
+    "authors": [
+        {
+            "name": "Prashant Sharma Dhungana"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "psr/http-client": "^1.0",
+        "psr/http-factory": "^1.0",
+        "psr/http-message": "^1.1 || ^2.0",
+        "psr/simple-cache": "^2.0 || ^3.0"
+    },
+    "require-dev": {
+        "guzzlehttp/guzzle": "^7.8",
+        "orchestra/testbench": "^8.22 || ^9.0 || ^10.0",
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "suggest": {
+        "guzzlehttp/guzzle": "A PSR-18 HTTP client and PSR-17 factories that work out of the box",
+        "laravel/framework": "Config file, Fhir facade and FhirClient injection via the bundled service provider"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Prashant\\Fhir\\Laravel\\FhirServiceProvider"
+            ],
+            "aliases": {
+                "Fhir": "Prashant\\Fhir\\Laravel\\Facades\\Fhir"
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Prashant\\Fhir\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Prashant\\Fhir\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
