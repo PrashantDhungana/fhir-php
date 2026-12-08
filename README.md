@@ -1,4 +1,10 @@
-# fhir-php
+# FHIR R4 PHP Client (Laravel-ready)
+
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/prashantdhungana/fhir-php.svg?style=flat-square)](https://packagist.org/packages/prashantdhungana/fhir-php)
+[![Total Downloads](https://img.shields.io/packagist/dt/prashantdhungana/fhir-php.svg?style=flat-square)](https://packagist.org/packages/prashantdhungana/fhir-php)
+[![PHP Version](https://img.shields.io/packagist/php-v/prashantdhungana/fhir-php.svg?style=flat-square)](https://packagist.org/packages/prashantdhungana/fhir-php)
+[![License](https://img.shields.io/packagist/l/prashantdhungana/fhir-php.svg?style=flat-square)](LICENSE)
+[![CI](https://github.com/PrashantDhungana/fhir-php/actions/workflows/ci.yml/badge.svg)](https://github.com/PrashantDhungana/fhir-php/actions/workflows/ci.yml)
 
 A small, framework-agnostic **FHIR R4** toolkit for PHP 8.2+.
 
