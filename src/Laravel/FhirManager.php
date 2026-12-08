@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Laravel;
+namespace PrashantDhungana\Fhir\Laravel;
 
 use Illuminate\Contracts\Cache\Factory as CacheFactory;
 use Illuminate\Contracts\Config\Repository as Config;
-use Prashant\Fhir\Auth\AccessTokenProvider;
-use Prashant\Fhir\Auth\ClientCredentialsTokenProvider;
-use Prashant\Fhir\Auth\StaticTokenProvider;
-use Prashant\Fhir\Client\FhirClient;
-use Prashant\Fhir\Client\HttpDiscovery;
+use PrashantDhungana\Fhir\Auth\AccessTokenProvider;
+use PrashantDhungana\Fhir\Auth\ClientCredentialsTokenProvider;
+use PrashantDhungana\Fhir\Auth\StaticTokenProvider;
+use PrashantDhungana\Fhir\Client\FhirClient;
+use PrashantDhungana\Fhir\Client\HttpDiscovery;
 use Psr\Http\Client\ClientInterface;
 
 /**

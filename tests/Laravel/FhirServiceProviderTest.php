@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests\Laravel;
+namespace PrashantDhungana\Fhir\Tests\Laravel;
 
 use Orchestra\Testbench\TestCase;
-use Prashant\Fhir\Client\FhirClient;
-use Prashant\Fhir\Laravel\Facades\Fhir;
-use Prashant\Fhir\Laravel\FhirManager;
-use Prashant\Fhir\Laravel\FhirServiceProvider;
-use Prashant\Fhir\Tests\Support\FakeHttpClient;
+use PrashantDhungana\Fhir\Client\FhirClient;
+use PrashantDhungana\Fhir\Laravel\Facades\Fhir;
+use PrashantDhungana\Fhir\Laravel\FhirManager;
+use PrashantDhungana\Fhir\Laravel\FhirServiceProvider;
+use PrashantDhungana\Fhir\Tests\Support\FakeHttpClient;
 
 final class FhirServiceProviderTest extends TestCase
 {

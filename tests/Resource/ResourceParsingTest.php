@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests\Resource;
+namespace PrashantDhungana\Fhir\Tests\Resource;
 
 use PHPUnit\Framework\TestCase;
-use Prashant\Fhir\Resource\AllergyIntolerance;
-use Prashant\Fhir\Resource\Appointment;
-use Prashant\Fhir\Resource\DocumentReference;
-use Prashant\Fhir\Resource\ParticipationType;
+use PrashantDhungana\Fhir\Resource\AllergyIntolerance;
+use PrashantDhungana\Fhir\Resource\Appointment;
+use PrashantDhungana\Fhir\Resource\DocumentReference;
+use PrashantDhungana\Fhir\Resource\ParticipationType;
 
 final class ResourceParsingTest extends TestCase
 {

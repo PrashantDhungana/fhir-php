@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Resource;
+namespace PrashantDhungana\Fhir\Resource;
 
-use Prashant\Fhir\DataType\DateTime;
+use PrashantDhungana\Fhir\DataType\DateTime;
 
 final class Attachment
 {

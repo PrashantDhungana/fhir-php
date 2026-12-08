@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir;
+namespace PrashantDhungana\Fhir;
 
 /**
  * Helpers for reading FHIR Bundle resources (search results, history, batch responses).

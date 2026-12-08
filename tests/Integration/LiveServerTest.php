@@ -2,22 +2,22 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests\Integration;
+namespace PrashantDhungana\Fhir\Tests\Integration;
 
 use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\TestCase;
-use Prashant\Fhir\Builder\AppointmentBuilder;
-use Prashant\Fhir\Builder\BundleBuilder;
-use Prashant\Fhir\Bundle;
-use Prashant\Fhir\Client\FhirClient;
-use Prashant\Fhir\DataType\HumanName;
-use Prashant\Fhir\DataType\Identifier;
-use Prashant\Fhir\Exception\RequestException;
-use Prashant\Fhir\Exception\VersionConflictException;
-use Prashant\Fhir\Resource\AllergyIntolerance;
-use Prashant\Fhir\Resource\Appointment;
-use Prashant\Fhir\Resource\DocumentReference;
-use Prashant\Fhir\Resource\ParticipationType;
+use PrashantDhungana\Fhir\Builder\AppointmentBuilder;
+use PrashantDhungana\Fhir\Builder\BundleBuilder;
+use PrashantDhungana\Fhir\Bundle;
+use PrashantDhungana\Fhir\Client\FhirClient;
+use PrashantDhungana\Fhir\DataType\HumanName;
+use PrashantDhungana\Fhir\DataType\Identifier;
+use PrashantDhungana\Fhir\Exception\RequestException;
+use PrashantDhungana\Fhir\Exception\VersionConflictException;
+use PrashantDhungana\Fhir\Resource\AllergyIntolerance;
+use PrashantDhungana\Fhir\Resource\Appointment;
+use PrashantDhungana\Fhir\Resource\DocumentReference;
+use PrashantDhungana\Fhir\Resource\ParticipationType;
 
 /**
  * Runs the client against a real FHIR R4 server. Not part of the default suite:
@@ -54,7 +54,7 @@ final class LiveServerTest extends TestCase
 
         self::$fhir = FhirClient::make(
             $url,
-            $token === null ? null : new \Prashant\Fhir\Auth\StaticTokenProvider($token),
+            $token === null ? null : new \PrashantDhungana\Fhir\Auth\StaticTokenProvider($token),
             guzzleOptions: ['timeout' => 90, 'connect_timeout' => 20],
         );
         self::$run = bin2hex(random_bytes(6));

@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Auth;
+namespace PrashantDhungana\Fhir\Auth;
 
 interface AccessTokenProvider
 {
     /**
      * Return a bearer token that is valid right now.
      *
-     * @throws \Prashant\Fhir\Exception\AuthenticationException
+     * @throws \PrashantDhungana\Fhir\Exception\AuthenticationException
      */
     public function getAccessToken(): string;
 

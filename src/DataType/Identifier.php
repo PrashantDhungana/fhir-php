@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\DataType;
+namespace PrashantDhungana\Fhir\DataType;
 
 final class Identifier
 {

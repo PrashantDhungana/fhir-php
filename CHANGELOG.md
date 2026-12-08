@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.1.0 - 2026-12-08
 
 - First version: `FhirClient` (PSR-18), `ClientCredentialsTokenProvider`, `Bundle` helpers,
   data-type helpers, `AllergyIntolerance` / `DocumentReference` / `Appointment` views and `AppointmentBuilder`.

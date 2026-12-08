@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests\DataType;
+namespace PrashantDhungana\Fhir\Tests\DataType;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
-use Prashant\Fhir\Client\Query;
-use Prashant\Fhir\DataType\CodeableConcept;
-use Prashant\Fhir\DataType\ContactPoint;
-use Prashant\Fhir\DataType\DateTime;
-use Prashant\Fhir\DataType\Extension;
-use Prashant\Fhir\DataType\HumanName;
-use Prashant\Fhir\DataType\Identifier;
-use Prashant\Fhir\DataType\Reference;
+use PrashantDhungana\Fhir\Client\Query;
+use PrashantDhungana\Fhir\DataType\CodeableConcept;
+use PrashantDhungana\Fhir\DataType\ContactPoint;
+use PrashantDhungana\Fhir\DataType\DateTime;
+use PrashantDhungana\Fhir\DataType\Extension;
+use PrashantDhungana\Fhir\DataType\HumanName;
+use PrashantDhungana\Fhir\DataType\Identifier;
+use PrashantDhungana\Fhir\DataType\Reference;
 
 final class DataTypeTest extends TestCase
 {

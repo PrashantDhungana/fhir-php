@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Client;
+namespace PrashantDhungana\Fhir\Client;
 
-use Prashant\Fhir\Exception\FhirException;
+use PrashantDhungana\Fhir\Exception\FhirException;
 use Psr\Http\Client\ClientInterface;
 use Psr\Http\Message\RequestFactoryInterface;
 use Psr\Http\Message\StreamFactoryInterface;

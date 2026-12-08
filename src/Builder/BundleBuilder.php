@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Builder;
+namespace PrashantDhungana\Fhir\Builder;
 
-use Prashant\Fhir\Client\ETag;
+use PrashantDhungana\Fhir\Client\ETag;
 
 /**
  * Builds a transaction or batch Bundle.

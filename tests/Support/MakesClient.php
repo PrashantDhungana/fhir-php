@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests\Support;
+namespace PrashantDhungana\Fhir\Tests\Support;
 
 use GuzzleHttp\Psr7\HttpFactory;
-use Prashant\Fhir\Auth\StaticTokenProvider;
-use Prashant\Fhir\Client\FhirClient;
+use PrashantDhungana\Fhir\Auth\StaticTokenProvider;
+use PrashantDhungana\Fhir\Client\FhirClient;
 
 trait MakesClient
 {

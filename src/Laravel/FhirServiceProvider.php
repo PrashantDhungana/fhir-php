@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Laravel;
+namespace PrashantDhungana\Fhir\Laravel;
 
 use Illuminate\Contracts\Foundation\Application;
 use Illuminate\Support\ServiceProvider;
-use Prashant\Fhir\Client\FhirClient;
+use PrashantDhungana\Fhir\Client\FhirClient;
 
 final class FhirServiceProvider extends ServiceProvider
 {

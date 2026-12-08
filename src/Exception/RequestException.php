@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Exception;
+namespace PrashantDhungana\Fhir\Exception;
 
 /**
  * The FHIR server answered with a non-2xx status.
@@ -28,7 +28,10 @@ class RequestException extends FhirException
 
         $diagnostics = $this->firstIssueText();
         if ($diagnostics !== null) {
-            $message .= ': '.mb_substr($diagnostics, 0, 300);
+            $truncated = function_exists('mb_substr')
+                ? mb_substr($diagnostics, 0, 300)
+                : substr($diagnostics, 0, 300);
+            $message .= ': '.$truncated;
         }
 
         parent::__construct($message, $statusCode);

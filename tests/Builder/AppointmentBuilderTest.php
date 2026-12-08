@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests\Builder;
+namespace PrashantDhungana\Fhir\Tests\Builder;
 
 use PHPUnit\Framework\TestCase;
-use Prashant\Fhir\Builder\AppointmentBuilder;
-use Prashant\Fhir\Resource\Appointment;
-use Prashant\Fhir\Resource\ParticipationType;
+use PrashantDhungana\Fhir\Builder\AppointmentBuilder;
+use PrashantDhungana\Fhir\Resource\Appointment;
+use PrashantDhungana\Fhir\Resource\ParticipationType;
 
 final class AppointmentBuilderTest extends TestCase
 {

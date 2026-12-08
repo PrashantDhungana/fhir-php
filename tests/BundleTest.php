@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests;
+namespace PrashantDhungana\Fhir\Tests;
 
 use PHPUnit\Framework\TestCase;
-use Prashant\Fhir\Bundle;
+use PrashantDhungana\Fhir\Bundle;
 
 final class BundleTest extends TestCase
 {

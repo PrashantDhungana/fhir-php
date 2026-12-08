@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Exception;
+namespace PrashantDhungana\Fhir\Exception;
 
 /**
  * The server could not be reached (DNS, TLS, timeout, connection refused...).

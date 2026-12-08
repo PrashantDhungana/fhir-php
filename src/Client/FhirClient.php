@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Client;
+namespace PrashantDhungana\Fhir\Client;
 
-use Prashant\Fhir\Auth\AccessTokenProvider;
-use Prashant\Fhir\Builder\BundleBuilder;
-use Prashant\Fhir\Bundle;
-use Prashant\Fhir\Exception\ConnectionException;
-use Prashant\Fhir\Exception\FhirException;
-use Prashant\Fhir\Exception\RequestException;
-use Prashant\Fhir\Exception\VersionConflictException;
+use PrashantDhungana\Fhir\Auth\AccessTokenProvider;
+use PrashantDhungana\Fhir\Builder\BundleBuilder;
+use PrashantDhungana\Fhir\Bundle;
+use PrashantDhungana\Fhir\Exception\ConnectionException;
+use PrashantDhungana\Fhir\Exception\FhirException;
+use PrashantDhungana\Fhir\Exception\RequestException;
+use PrashantDhungana\Fhir\Exception\VersionConflictException;
 use Psr\Http\Client\ClientExceptionInterface;
 use Psr\Http\Client\ClientInterface;
 use Psr\Http\Message\RequestFactoryInterface;

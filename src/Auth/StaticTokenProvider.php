@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Auth;
+namespace PrashantDhungana\Fhir\Auth;
 
 /**
  * Use a token you already have (tests, SMART launch, tokens issued elsewhere).

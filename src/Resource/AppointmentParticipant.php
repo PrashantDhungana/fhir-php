@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Resource;
+namespace PrashantDhungana\Fhir\Resource;
 
-use Prashant\Fhir\DataType\CodeableConcept;
-use Prashant\Fhir\DataType\Reference;
+use PrashantDhungana\Fhir\DataType\CodeableConcept;
+use PrashantDhungana\Fhir\DataType\Reference;
 
 final class AppointmentParticipant
 {

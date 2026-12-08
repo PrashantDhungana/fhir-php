@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\DataType;
+namespace PrashantDhungana\Fhir\DataType;
 
 /**
  * Helpers for FHIR Reference strings such as "Patient/123", "Patient/123/_history/2",

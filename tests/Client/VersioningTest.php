@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests\Client;
+namespace PrashantDhungana\Fhir\Tests\Client;
 
 use GuzzleHttp\Psr7\Response;
 use PHPUnit\Framework\TestCase;
-use Prashant\Fhir\Client\ETag;
-use Prashant\Fhir\Exception\FhirException;
-use Prashant\Fhir\Exception\RequestException;
-use Prashant\Fhir\Exception\VersionConflictException;
-use Prashant\Fhir\Tests\Support\FakeHttpClient;
-use Prashant\Fhir\Tests\Support\MakesClient;
+use PrashantDhungana\Fhir\Client\ETag;
+use PrashantDhungana\Fhir\Exception\FhirException;
+use PrashantDhungana\Fhir\Exception\RequestException;
+use PrashantDhungana\Fhir\Exception\VersionConflictException;
+use PrashantDhungana\Fhir\Tests\Support\FakeHttpClient;
+use PrashantDhungana\Fhir\Tests\Support\MakesClient;
 
 final class VersioningTest extends TestCase
 {

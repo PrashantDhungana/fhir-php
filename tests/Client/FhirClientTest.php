@@ -2,20 +2,20 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests\Client;
+namespace PrashantDhungana\Fhir\Tests\Client;
 
 use GuzzleHttp\Exception\ConnectException;
 use GuzzleHttp\Psr7\HttpFactory;
 use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\Psr7\Response;
 use PHPUnit\Framework\TestCase;
-use Prashant\Fhir\Auth\AccessTokenProvider;
-use Prashant\Fhir\Client\FhirClient;
-use Prashant\Fhir\DataType\DateTime;
-use Prashant\Fhir\Exception\ConnectionException;
-use Prashant\Fhir\Exception\FhirException;
-use Prashant\Fhir\Exception\RequestException;
-use Prashant\Fhir\Tests\Support\FakeHttpClient;
+use PrashantDhungana\Fhir\Auth\AccessTokenProvider;
+use PrashantDhungana\Fhir\Client\FhirClient;
+use PrashantDhungana\Fhir\DataType\DateTime;
+use PrashantDhungana\Fhir\Exception\ConnectionException;
+use PrashantDhungana\Fhir\Exception\FhirException;
+use PrashantDhungana\Fhir\Exception\RequestException;
+use PrashantDhungana\Fhir\Tests\Support\FakeHttpClient;
 
 final class FhirClientTest extends TestCase
 {

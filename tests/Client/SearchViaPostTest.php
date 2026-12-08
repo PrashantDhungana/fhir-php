@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests\Client;
+namespace PrashantDhungana\Fhir\Tests\Client;
 
 use PHPUnit\Framework\TestCase;
-use Prashant\Fhir\Auth\StaticTokenProvider;
-use Prashant\Fhir\Client\FhirClient;
-use Prashant\Fhir\Tests\Support\FakeHttpClient;
-use Prashant\Fhir\Tests\Support\MakesClient;
+use PrashantDhungana\Fhir\Auth\StaticTokenProvider;
+use PrashantDhungana\Fhir\Client\FhirClient;
+use PrashantDhungana\Fhir\Tests\Support\FakeHttpClient;
+use PrashantDhungana\Fhir\Tests\Support\MakesClient;
 
 final class SearchViaPostTest extends TestCase
 {

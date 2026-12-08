@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Client;
+namespace PrashantDhungana\Fhir\Client;
 
-use Prashant\Fhir\DataType\Reference;
+use PrashantDhungana\Fhir\DataType\Reference;
 
 /**
  * The server's answer to a transaction or batch, matched back to what you sent.

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Exception;
+namespace PrashantDhungana\Fhir\Exception;
 
 /**
  * The resource changed on the server since you read it (If-Match did not match).

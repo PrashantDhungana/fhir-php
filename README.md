@@ -18,7 +18,7 @@ Resources stay plain arrays (decoded JSON), so it works with any profile or impl
 ## Installation
 
 ```bash
-composer require prashant/fhir-php guzzlehttp/guzzle
+composer require prashantdhungana/fhir-php guzzlehttp/guzzle
 ```
 
 Guzzle is only a suggestion. Any PSR-18 client with PSR-17 factories works (Symfony HttpClient, Buzz...).
@@ -26,8 +26,8 @@ Guzzle is only a suggestion. Any PSR-18 client with PSR-17 factories works (Symf
 ## Quick start
 
 ```php
-use Prashant\Fhir\Auth\ClientCredentialsTokenProvider;
-use Prashant\Fhir\Client\FhirClient;
+use PrashantDhungana\Fhir\Auth\ClientCredentialsTokenProvider;
+use PrashantDhungana\Fhir\Client\FhirClient;
 
 $tokens = ClientCredentialsTokenProvider::make(
     tokenUrl: 'https://auth.example.org/oauth/token',
@@ -69,11 +69,11 @@ FHIR_VERIFY_SSL=/path/to/ca-bundle.pem
 Then use the facade or inject the client:
 
 ```php
-use Prashant\Fhir\Laravel\Facades\Fhir;
+use PrashantDhungana\Fhir\Laravel\Facades\Fhir;
 
 $patient = Fhir::read('Patient', '123');
 
-public function __construct(private \Prashant\Fhir\Client\FhirClient $fhir) {}
+public function __construct(private \PrashantDhungana\Fhir\Client\FhirClient $fhir) {}
 ```
 
 Tokens are cached in Laravel's cache (`FHIR_CACHE_STORE` picks the store), so queue workers share one token instead of each logging in.
@@ -110,8 +110,8 @@ Fhir::useHttpClient($fakeHttpClient);
 ## Searching
 
 ```php
-use Prashant\Fhir\Bundle;
-use Prashant\Fhir\DataType\DateTime;
+use PrashantDhungana\Fhir\Bundle;
+use PrashantDhungana\Fhir\DataType\DateTime;
 
 // One page
 $bundle = $fhir->search('Appointment', [
@@ -192,7 +192,7 @@ $appointment['status'] = 'cancelled';
 
 try {
     $fhir->updateIfUnchanged($appointment);
-} catch (\Prashant\Fhir\Exception\VersionConflictException $e) {
+} catch (\PrashantDhungana\Fhir\Exception\VersionConflictException $e) {
     // Changed on the server since you read it
 }
 
@@ -205,7 +205,7 @@ $fhir->delete('Appointment', $id, ifMatch: '3');
 A transaction saves several resources in one request, all or nothing. `create()` returns a placeholder reference that other entries can point to; the server replaces it with the real id.
 
 ```php
-use Prashant\Fhir\Builder\{AppointmentBuilder, BundleBuilder};
+use PrashantDhungana\Fhir\Builder\{AppointmentBuilder, BundleBuilder};
 
 $tx = BundleBuilder::transaction();
 
@@ -250,7 +250,7 @@ $response->outcome(2);                    // OperationOutcome for a failed entry
 $slots = $fhir->operation('Slot/$find', ['schedule' => 'Schedule/abc', 'start' => '2026-11-20']);
 $everything = $fhir->operation('Patient/123/$everything');
 
-use Prashant\Fhir\Resource\DocumentReference;
+use PrashantDhungana\Fhir\Resource\DocumentReference;
 
 $file = $fhir->binaryAccessRead('DocumentReference', 'doc-1', DocumentReference::ATTACHMENT_PATH);
 file_put_contents('letter.pdf', $file->content); // $file->contentType === 'application/pdf'
@@ -261,7 +261,7 @@ $fhir->binaryAccessWrite('DocumentReference', 'doc-1', DocumentReference::ATTACH
 ## Data-type helpers
 
 ```php
-use Prashant\Fhir\DataType\{CodeableConcept, ContactPoint, HumanName, Identifier, Reference};
+use PrashantDhungana\Fhir\DataType\{CodeableConcept, ContactPoint, HumanName, Identifier, Reference};
 
 Identifier::value($patient['identifier'] ?? [], 'http://ns.electronichealth.net.au/id/medicare-number');
 Identifier::valueByType($patient['identifier'] ?? [], 'MR');
@@ -283,7 +283,7 @@ Reference::make('Schedule', 'abc');                           // "Schedule/abc"
 ## Reading resources
 
 ```php
-use Prashant\Fhir\Resource\{AllergyIntolerance, Appointment, DocumentReference, ParticipationType};
+use PrashantDhungana\Fhir\Resource\{AllergyIntolerance, Appointment, DocumentReference, ParticipationType};
 
 $allergy = AllergyIntolerance::fromArray($resource);
 $allergy->name;            // from code, or the first reaction's substance
@@ -305,7 +305,7 @@ Every view has `toArray()` for storing or returning as JSON. Profile-specific ex
 ## Building an Appointment
 
 ```php
-use Prashant\Fhir\Builder\AppointmentBuilder;
+use PrashantDhungana\Fhir\Builder\AppointmentBuilder;
 
 $appointment = AppointmentBuilder::make()
     ->status('proposed')

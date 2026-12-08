@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests\Builder;
+namespace PrashantDhungana\Fhir\Tests\Builder;
 
 use PHPUnit\Framework\TestCase;
-use Prashant\Fhir\Builder\AppointmentBuilder;
-use Prashant\Fhir\Builder\BundleBuilder;
-use Prashant\Fhir\Client\BundleResponse;
-use Prashant\Fhir\Exception\RequestException;
-use Prashant\Fhir\Tests\Support\FakeHttpClient;
-use Prashant\Fhir\Tests\Support\MakesClient;
+use PrashantDhungana\Fhir\Builder\AppointmentBuilder;
+use PrashantDhungana\Fhir\Builder\BundleBuilder;
+use PrashantDhungana\Fhir\Client\BundleResponse;
+use PrashantDhungana\Fhir\Exception\RequestException;
+use PrashantDhungana\Fhir\Tests\Support\FakeHttpClient;
+use PrashantDhungana\Fhir\Tests\Support\MakesClient;
 
 final class BundleBuilderTest extends TestCase
 {

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Client;
+namespace PrashantDhungana\Fhir\Client;
 
 /**
  * FHIR version-aware ETags: a resource with meta.versionId "3" has the ETag W/"3".

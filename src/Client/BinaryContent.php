@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Client;
+namespace PrashantDhungana\Fhir\Client;
 
 final class BinaryContent
 {

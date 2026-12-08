@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Auth;
+namespace PrashantDhungana\Fhir\Auth;
 
-use Prashant\Fhir\Client\HttpDiscovery;
-use Prashant\Fhir\Exception\AuthenticationException;
+use PrashantDhungana\Fhir\Client\HttpDiscovery;
+use PrashantDhungana\Fhir\Exception\AuthenticationException;
 use Psr\Http\Client\ClientExceptionInterface;
 use Psr\Http\Client\ClientInterface;
 use Psr\Http\Message\RequestFactoryInterface;

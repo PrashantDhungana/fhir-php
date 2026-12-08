@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Resource;
+namespace PrashantDhungana\Fhir\Resource;
 
-use Prashant\Fhir\DataType\CodeableConcept;
-use Prashant\Fhir\DataType\DateTime;
-use Prashant\Fhir\DataType\Reference;
+use PrashantDhungana\Fhir\DataType\CodeableConcept;
+use PrashantDhungana\Fhir\DataType\DateTime;
+use PrashantDhungana\Fhir\DataType\Reference;
 
 /**
  * Flattened, read-only view of a FHIR R4 AllergyIntolerance.

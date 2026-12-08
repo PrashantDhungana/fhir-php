@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Tests\Auth;
+namespace PrashantDhungana\Fhir\Tests\Auth;
 
 use GuzzleHttp\Exception\ConnectException;
 use GuzzleHttp\Psr7\HttpFactory;
 use GuzzleHttp\Psr7\Request;
 use PHPUnit\Framework\TestCase;
-use Prashant\Fhir\Auth\ClientCredentialsTokenProvider;
-use Prashant\Fhir\Exception\AuthenticationException;
-use Prashant\Fhir\Tests\Support\ArrayCache;
-use Prashant\Fhir\Tests\Support\FakeHttpClient;
+use PrashantDhungana\Fhir\Auth\ClientCredentialsTokenProvider;
+use PrashantDhungana\Fhir\Exception\AuthenticationException;
+use PrashantDhungana\Fhir\Tests\Support\ArrayCache;
+use PrashantDhungana\Fhir\Tests\Support\FakeHttpClient;
 
 final class ClientCredentialsTokenProviderTest extends TestCase
 {

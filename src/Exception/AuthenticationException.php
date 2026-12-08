@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Exception;
+namespace PrashantDhungana\Fhir\Exception;
 
 /**
  * An access token could not be obtained. The message never contains the client secret.

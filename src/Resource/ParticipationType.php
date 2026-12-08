@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Resource;
+namespace PrashantDhungana\Fhir\Resource;
 
 /**
  * Common codes from http://terminology.hl7.org/CodeSystem/v3-ParticipationType

@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Prashant\Fhir\Builder;
+namespace PrashantDhungana\Fhir\Builder;
 
-use Prashant\Fhir\DataType\DateTime;
-use Prashant\Fhir\DataType\Identifier;
-use Prashant\Fhir\DataType\Reference;
-use Prashant\Fhir\Resource\Appointment;
-use Prashant\Fhir\Resource\ParticipationType;
+use PrashantDhungana\Fhir\DataType\DateTime;
+use PrashantDhungana\Fhir\DataType\Identifier;
+use PrashantDhungana\Fhir\DataType\Reference;
+use PrashantDhungana\Fhir\Resource\Appointment;
+use PrashantDhungana\Fhir\Resource\ParticipationType;
 
 /**
  * Fluent builder for a FHIR R4 Appointment, returned as a plain array ready to POST/PUT.

@@ -1,5 +1,5 @@
 {
-    "name": "prashant/fhir-php",
+    "name": "prashantdhungana/fhir-php",
     "description": "A small, framework-agnostic FHIR R4 client and toolkit for PHP: OAuth2 client credentials, safe Bundle pagination, data-type helpers, resource parsers and an Appointment builder.",
     "type": "library",
     "license": "MIT",
@@ -36,21 +36,21 @@
     "extra": {
         "laravel": {
             "providers": [
-                "Prashant\\Fhir\\Laravel\\FhirServiceProvider"
+                "PrashantDhungana\\Fhir\\Laravel\\FhirServiceProvider"
             ],
             "aliases": {
-                "Fhir": "Prashant\\Fhir\\Laravel\\Facades\\Fhir"
+                "Fhir": "PrashantDhungana\\Fhir\\Laravel\\Facades\\Fhir"
             }
         }
     },
     "autoload": {
         "psr-4": {
-            "Prashant\\Fhir\\": "src/"
+            "PrashantDhungana\\Fhir\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Prashant\\Fhir\\Tests\\": "tests/"
+            "PrashantDhungana\\Fhir\\Tests\\": "tests/"
         }
     },
     "scripts": {
