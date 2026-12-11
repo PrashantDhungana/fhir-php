@@ -1,4 +1,4 @@
-# FHIR R4 PHP Client (Laravel-ready)
+# FHIR R4 PHP Client
 
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/prashantdhungana/fhir-php.svg?style=flat-square)](https://packagist.org/packages/prashantdhungana/fhir-php)
 [![Total Downloads](https://img.shields.io/packagist/dt/prashantdhungana/fhir-php.svg?style=flat-square)](https://packagist.org/packages/prashantdhungana/fhir-php)
